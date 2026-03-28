@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1",
+    "product": "Brake Pad Set",
+    "customer": "Alex Carter",
+    "cost": 42.0,
+    "sale_price": 89.99,
+    "markup_percent": 114.26,
+    "tax_percent": 8.25,
+    "quantity": 1,
+    "subtotal": 89.99,
+    "tax_amount": 7.42,
+    "total": 97.41,
+    "gross_profit": 47.99,
+    "status": "Paid",
+    "created_at": "2026-03-28T00:00:00Z",
+    "notes": "Sample data only."
+  }
+]

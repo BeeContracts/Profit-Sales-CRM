@@ -1,0 +1,6 @@
+{
+  "publishable_key": "pk_live_XXXXXXXXXXXXXXXXXXXXXXXX",
+  "secret_key": "sk_live_XXXXXXXXXXXXXXXXXXXXXXXX",
+  "price_id": "price_XXXXXXXXXXXXXXXXXXXXXXXX",
+  "customer_email": "__CUSTOMER_EMAIL__"
+}
